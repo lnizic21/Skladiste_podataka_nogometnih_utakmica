@@ -1,4 +1,4 @@
-#Sažetak
+# Sažetak
 Rad se temelji na zadatku u sklopu kolegija „Skladišta Podataka i Poslovna Inteligencija“ 
 na Fakultetu Organzicaije i Informatike, Varaždin. U sklopu zadatka odabrani su podatci 
 preko online platformi te na temelju njih bilo potrebno napraviti ETL proces za kreiranje 
@@ -10,7 +10,7 @@ temelju prilagođenog kriterija. Naravnog nakon čišćenja podataka i kreiranja
 tablice podatci su učitani u program Tablea Public u kojem su kreirani izvještajni vezanu uz 
 domenu područja podataka. 
 
-#Video koji prikazuje proces izrade ETL procesa i kreiranja upita
+# Video koji prikazuje proces izrade ETL procesa i kreiranja upita
 https://drive.google.com/file/d/18BoUL8zOa6anQXKjnrvlV5IeGsP0s-6I/view?usp=sharing 
 
 
